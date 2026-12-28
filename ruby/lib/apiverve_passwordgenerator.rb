@@ -4,6 +4,6 @@ require_relative "apiverve_passwordgenerator/client"
 
 module APIVerve
   module Passwordgenerator
-    VERSION = "1.2.8"
+    VERSION = "1.2.9"
   end
 end
